@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Vaishnavi Vijay Saraf</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+        <li>
+          <a href="#" class="resume-btn" id="viewResumeBtn">
+            <img src="Icons/pdf_icon.png" alt="" style="width: 16px; vertical-align: middle; margin-right: 6px;">
+            View Resume
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="section">
+    <h2>Welcome to My Portfolio</h2>
+  </section>
+
+  <section id="about" class="section about-section">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="about-image">
+        <img src="Icons/AboutV.jpeg" alt="My Photo" />
+      </div>
+      <div class="about-text">
+        <p>Vaishnavi Vijay Saraf, a Final year Computer Science student in JSPM's Jayawantrao Sawant College of Engineering, Hadapsar, Pune</p>
+        <p>With a strong foundation in software development and a keen interest in Data Science and Web Technologies, I love building applications that make an impact and working on the data.</p>
+        <p>Throughout my academic journey, I’ve worked on projects of full-stack web applications. I’m always eager to learn new tools, collaborate on meaningful work, and grow as a developer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section skills-section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <img src="Icons/java_logo.png" alt="Java" />
+        <p>Java</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/react_logo.png" alt="React" />
+        <p>React</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/javascript_logo.png" alt="JavaScript" />
+        <p>JavaScript</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/html_logo.png" alt="HTML/CSS" />
+        <p>HTML/CSS</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/mysql_logo.png" alt="MySQL" />
+        <p>MySQL</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/vscode_logo.png" alt="VSCode" />
+        <p>VSCode</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/github_logo.png" alt="GitHub" />
+        <p>GitHub</p>
+      </div>
+      <div class="skill-item">
+        <img src="Icons/git_logo.png" alt="Git" />
+        <p>Git</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h1>Projects</h1>
+    <div class="projects-container">
+      <div class="project">
+        <h2>Library Management System</h2>
+        <img src="Icons/LMS.png" height="200px" width="350px" alt="Library Management System">
+        <p>The Library Management System is a full-stack web application developed using Django (Python web framework) with SQLite as the backend database. It simplifies daily library tasks like managing books and tracking borrowers through a user-friendly interface.</p>
+      </div>
+      <div class="project">
+        <h2>Car Parking System</h2>
+        <img src="Icons/carparking.jpeg" height="300px" width="400px" alt="Car Parking System">
+        <p>It is a hardware-based project for designing an automated car parking system using Arduino and IR sensors.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" class="section">
+    <h1>Certificates</h1>
+    <div class="certificates-grid">
+      <div class="cert-item">
+        <h3>Internship Certificate</h3>
+        <img src="Icons/Internship.jpeg" alt="Internship Certificate">
+      </div>
+      <div class="cert-item">
+        <h3>IEEE Eureka Certificate</h3>
+        <img src="Icons/IEEEcertificate.jpeg" alt="IEEE Certificate">
+      </div>
+      <div class="cert-item">
+        <h3>Frontend Certificate</h3>
+        <img src="Icons/certificateFe.jpeg" alt="Frontend Certificate">
+      </div>
+      <div class="cert-item">
+        <h3>Backend Certificate</h3>
+        <img src="Icons/certficateBe.jpeg" alt="Backend Certificate">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+
+  <!-- Resume Modal -->
+  <div id="resumeModal" class="modal">
+    <span class="close" id="closeModal">&times;</span>
+    <img class="modal-content" id="resumeImage" src="Icons\resume.jpeg" alt="Resume Image">
+  </div>
+
+  <script>
+    // JavaScript to handle resume modal
+    const viewResumeBtn = document.getElementById('viewResumeBtn');
+    const modal = document.getElementById('resumeModal');
+    const closeBtn = document.getElementById('closeModal');
+
+    viewResumeBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      modal.style.display = 'block';
+    });
+
+    closeBtn.addEventListener('click', function () {
+      modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
